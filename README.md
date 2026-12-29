@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة flask_prometheus_metrics للغة APL
 
 مكتبة flask_prometheus_metrics للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `flask_prometheus_metrics`.
